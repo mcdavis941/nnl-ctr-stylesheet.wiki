@@ -1,6 +1,4 @@
-# Development Notes
-
-## Styling Primary Toolbarbuttons
+# Styling Primary Toolbarbuttons
 
     Here's how we handle rules for primary toolbarbutton image regions.
     
